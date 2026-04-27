@@ -1,0 +1,33 @@
+{
+  "name": "_auto_1b6e3bee2db04dc5b97beca44416f59b",
+  "leadAgentId": "1b6e3bee2db04dc5b97beca44416f59b",
+  "workspacePath": "e:\\Show work\\Car anasys",
+  "createdAt": "2026-04-27T10:44:43.703Z",
+  "options": {
+    "workspacePath": "e:\\Show work\\Car anasys",
+    "isAutoTeam": true
+  },
+  "members": [
+    {
+      "memberId": "team-lead@_auto_1b6e3bee2db04dc5b97beca44416f59b",
+      "name": "team-lead",
+      "role": "Team Lead - coordinates the team and interacts with the user"
+    },
+    {
+      "memberId": "vehicle-data-collector@_auto_1b6e3bee2db04dc5b97beca44416f59b",
+      "name": "vehicle-data-collector",
+      "role": "搜索130+新能源车型参数"
+    },
+    {
+      "memberId": "sales-data-collector@_auto_1b6e3bee2db04dc5b97beca44416f59b",
+      "name": "sales-data-collector",
+      "role": "收集月度销量时间序列"
+    },
+    {
+      "memberId": "macro-data-collector@_auto_1b6e3bee2db04dc5b97beca44416f59b",
+      "name": "macro-data-collector",
+      "role": "收集宏观指标和基础设施数据"
+    }
+  ],
+  "isAutoTeam": true
+}

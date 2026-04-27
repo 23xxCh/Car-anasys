@@ -1,0 +1,20 @@
+[
+  {
+    "id": "msg-1777286718384-vg3wy3",
+    "from": "team-lead",
+    "to": "sales-data-collector",
+    "type": "message",
+    "content": "请汇报当前进展，你收集了多少品牌的月度销量数据？",
+    "timestamp": "2026-04-27T10:45:18.384Z",
+    "read": true
+  },
+  {
+    "id": "msg-1777286727467-0dh2e3",
+    "from": "team-lead",
+    "to": "sales-data-collector",
+    "type": "message",
+    "content": "请尽快回复收集结果。",
+    "timestamp": "2026-04-27T10:45:27.467Z",
+    "read": true
+  }
+]

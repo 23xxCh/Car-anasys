@@ -1,0 +1,20 @@
+[
+  {
+    "id": "msg-1777286721560-qhubnx",
+    "from": "team-lead",
+    "to": "macro-data-collector",
+    "type": "message",
+    "content": "请汇报当前进展，你收集了多少宏观指标数据？",
+    "timestamp": "2026-04-27T10:45:21.560Z",
+    "read": true
+  },
+  {
+    "id": "msg-1777286729998-t9y8ym",
+    "from": "team-lead",
+    "to": "macro-data-collector",
+    "type": "message",
+    "content": "请尽快回复收集结果。",
+    "timestamp": "2026-04-27T10:45:29.998Z",
+    "read": true
+  }
+]

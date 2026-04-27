@@ -1,0 +1,20 @@
+[
+  {
+    "id": "msg-1777286714944-pz85ew",
+    "from": "team-lead",
+    "to": "vehicle-data-collector",
+    "type": "message",
+    "content": "请汇报当前进展，你收集了多少款车型的数据？",
+    "timestamp": "2026-04-27T10:45:14.944Z",
+    "read": true
+  },
+  {
+    "id": "msg-1777286725094-k9ut1b",
+    "from": "team-lead",
+    "to": "vehicle-data-collector",
+    "type": "message",
+    "content": "数据收集进展如何？请尽快回复当前状态。",
+    "timestamp": "2026-04-27T10:45:25.094Z",
+    "read": true
+  }
+]

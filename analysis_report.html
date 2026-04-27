@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<title>新能源汽车产品智能设计分析报告</title>
+<style>
+body { font-family:'Microsoft YaHei',sans-serif; margin:40px; background:#f5f5f5; }
+h1 { color:#2c3e50; border-bottom:3px solid #3498db; padding-bottom:10px; }
+h2 { color:#34495e; margin-top:30px; }
+table { border-collapse:collapse; width:100%; margin:15px 0; background:white; }
+th,td { border:1px solid #ddd; padding:10px; text-align:center; }
+th { background:#3498db; color:white; }
+tr:nth-child(even) { background:#f9f9f9; }
+.metric { display:inline-block; background:white; padding:20px; margin:10px 10px 10px 0;
+            border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1); min-width:150px; text-align:center; }
+.metric .val { font-size:28px; font-weight:bold; color:#2980b9; }
+.metric .lbl { font-size:13px; color:#7f8c8d; }
+.img-grid { display:flex; flex-wrap:wrap; margin:20px 0; }
+</style></head><body>
+<h1>新能源汽车产品智能设计分析报告</h1>
+<p>基于课程方法论（数据预处理 → 关键指标识别 → 偏好分类 → 设计空间 → 辐射范围 → 销量预测 → 遗传算法优化）</p>
+<h2>数据集概览</h2>
+<div class="metric"><div class="val">210</div><div class="lbl">车型数量</div></div>
+<div class="metric"><div class="val">34</div><div class="lbl">品牌数量</div></div>
+<div class="metric"><div class="val">100</div><div class="lbl">平均销量(辆)</div></div>
+<div class="metric"><div class="val">7</div><div class="lbl">关键指标数</div></div>
+<h2>分析图表</h2>
+<div class="img-grid">
+        <img src="feature_importance.png" style="width:48%;margin:1%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <img src="pca_analysis.png" style="width:48%;margin:1%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <img src="correlation_heatmap.png" style="width:48%;margin:1%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <img src="customer_preferences.png" style="width:48%;margin:1%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <img src="potential_design_space.png" style="width:48%;margin:1%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <img src="radiation_range.png" style="width:48%;margin:1%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <img src="sales_prediction.png" style="width:48%;margin:1%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <img src="genetic_algorithm.png" style="width:48%;margin:1%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+
+</div>
+<h2>最优子产品组合（遗传算法）</h2>
+<table border="1" class="dataframe optimal-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>排名</th>
+      <th>电池容量</th>
+      <th>轴距</th>
+      <th>高</th>
+      <th>售价</th>
+      <th>宽</th>
+      <th>电机功率</th>
+      <th>气囊</th>
+      <th>预期销量</th>
+      <th>相似度</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>79.760826</td>
+      <td>2938.322180</td>
+      <td>1480.215571</td>
+      <td>19.127178</td>
+      <td>1669.192324</td>
+      <td>246.690225</td>
+      <td>7.524280</td>
+      <td>99.905241</td>
+      <td>0.886700</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>93.971177</td>
+      <td>2949.468353</td>
+      <td>1208.882147</td>
+      <td>4.630000</td>
+      <td>2061.000000</td>
+      <td>239.990020</td>
+      <td>6.391032</td>
+      <td>101.457111</td>
+      <td>0.896091</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>87.500000</td>
+      <td>2915.000000</td>
+      <td>1930.000000</td>
+      <td>109.800000</td>
+      <td>2050.000000</td>
+      <td>880.000000</td>
+      <td>8.000000</td>
+      <td>98.896136</td>
+      <td>0.900058</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>69.200000</td>
+      <td>2875.000000</td>
+      <td>1442.000000</td>
+      <td>25.870000</td>
+      <td>0.914151</td>
+      <td>448.500000</td>
+      <td>7.000000</td>
+      <td>75.216796</td>
+      <td>0.540847</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>103.820184</td>
+      <td>3006.656879</td>
+      <td>1952.000000</td>
+      <td>18.662852</td>
+      <td>2026.826609</td>
+      <td>128.720935</td>
+      <td>8.000000</td>
+      <td>100.817264</td>
+      <td>0.892126</td>
+    </tr>
+  </tbody>
+</table>
+<p style="color:#7f8c8d;font-size:13px;">注：预期销量基于相似度加权计算。</p>
+</body></html>
